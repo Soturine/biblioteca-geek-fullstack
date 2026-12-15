@@ -21,3 +21,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 - https://csrc.nist.gov/Projects/ssdf
 - https://standards.ieee.org/ieee/29119-4/7500/
 - https://www.w3.org/WAI/test-evaluate/
+
+## Worked transactional scenario (NOT_RUN)
+
+Map actual routes, roles, reservation/loan services, MySQL schema and MongoDB log semantics before implementation; the following is a candidate, conditional on confirmed rules. In disposable DB create two fictional authorized readers and one available copy. Concurrent requests should not both claim the last copy when exclusivity is required. Read authoritative database state and actual HTTP responses; a PDF/report must agree with stored events, not just exist. Add permitted reader action, unauthorized cross-user access, repeated request and audit-log outage; verify that the documented policy determines outcomes, not a particular locking mechanism. Compare keeping existing MVC/service design, targeted transaction/constraint and a larger redesign only if needed. Native tests and real DB integration protect invariants; user walkthrough validates actual reservation experience. Record revision, fixture, concurrent execution schedule and resulting rows; no production database or new dependencies. [NASA V&V](https://www.nasa.gov/reference/5-0-product-realization/).
